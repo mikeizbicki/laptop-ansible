@@ -23,6 +23,7 @@
           - konqueror
           - okular
           - okular-extra-backends
+          - xournal
           - xsane
 
           # media
@@ -63,6 +64,7 @@
           - rsync
           - sshfs
           - strace
+          - tmux
           - xclip
           - xmlstarlet
           - xsel
